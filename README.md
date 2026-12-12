@@ -31,7 +31,7 @@ and requires no technical knowledge to use.
 | 7z | Not supported |
 | ISO, PPMd-compressed ZIP, legacy `.r00` RAR sets | Not supported |
 
-All archives and destinations must reside on NTFS drives.
+All archives and destinations must reside on NTFS drives. More supported formats incoming.
 
 ## Important notice
 
