@@ -87,6 +87,10 @@ To build the executable manually:
 Issues may be reported through the repository's **Issues** tab, including the
 exact error message shown.
 
+## Is This Vibecoded??
+
+Yes, Absolutely, im dumb af
+
 ## License
 
 Released under the MIT License.
